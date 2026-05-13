@@ -1,4 +1,4 @@
-# Hi, I'm Raissy! 
+# Hi, I'm Raíssy! 
 
 I am an **Analysis and Systems Development** student focused on process automation and systems integration.
 
