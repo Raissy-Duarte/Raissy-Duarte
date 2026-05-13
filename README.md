@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Raissy! 
 
-<!--
-**Raissy-Duarte/Raissy-Duarte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an **Analysis and Systems Development** student focused on process automation and systems integration.
 
-Here are some ideas to get you started:
+I believe technology should simplify daily life. That's why I dedicate my time to transforming standard spreadsheets into intelligent tools using **JavaScript** and **Google Apps Script**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Current Focus:
+* **Google Apps Script:** Developing automation scripts to optimize workflows within the Google Workspace ecosystem.
+* **APIs:** Connecting spreadsheets to external services for real-time data collection and processing.
+* **Programming Logic:** Deepening my JavaScript knowledge to write cleaner, more efficient, and scalable code.
+
+### Tech Stack & Tools:
+* **Languages:** JavaScript (ES6+)
+* **Tools:** Google Apps Script, Git, GitHub, and Google Sheets (Advanced).
+* **Skills:** REST API consumption and JSON manipulation.
+
+### Contact Me:
+* **LinkedIn:** https://www.linkedin.com/in/raissy-duarte
+* **Email:** raissyduarte@gmail.com
